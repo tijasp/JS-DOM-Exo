@@ -23,6 +23,14 @@
 
     // Supprimer les message à supprimer ! (qui contiennent le mot "supprimer")
     // écrire la fonction qui fera le travail de suppression lors du "click" sur le bouton
+    function suppress() {
+        const section = document.getElementById("yield");
+        section.childNodes.forEach(element => {
+            if (element.textContent.includes("supprimer")) {
+                element.remove();
+            };
+        });
+    };
 
 </script>
 </body>

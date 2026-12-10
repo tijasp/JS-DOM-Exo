@@ -15,11 +15,19 @@
 <!-- À appeler dans une feuille js à part -->
 <script type="text/javascript">
     let pizzas = ["5 fromages", "Montagnarde", "Tartiflette", "Marguerita supplément fromage", "Reine mozza"];
+    const pizzaList = document.querySelector("#yield ul");
 
     /*
      * Faire une boucle sur les pizzas
      * Ajouter chaque pizza en tant qu'élément de list dans "ul"
      */
+    
+    pizzas.forEach(pizza => {
+        const newEl = document.createElement("li");
+        newEl.textContent = pizza;
+        pizzaList.appendChild(newEl);
+    });
+
 </script>
 </body>
 </html>

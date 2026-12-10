@@ -23,6 +23,14 @@
      * - une couleur marron (en modifiant directement le style de l'élément "span")
      *
      */
+
+    const newElement = document.createElement("span");
+    newElement.className = "selected"
+    newElement.textContent = "Espresso";
+    newElement.style.color = "brown";
+
+    coffee.appendChild(newElement);
+
 </script>
 </body>
 </html>
